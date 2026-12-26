@@ -1,0 +1,6 @@
+{
+  "name": "ElektroPro",
+  "description": "Elektrik mühendisliği hesaplayıcıları, Türk yönetmelikleri, şemalar, çatı GES, beyaz eşya ve klima analizi, EV şarj rehberi ve Gemini AI asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
